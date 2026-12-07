@@ -1,4 +1,4 @@
-<!doctype html><html lang="ja"><head><meta charset="utf-8"><link rel="apple-touch-icon" sizes="180x180" href="./apple-touch-icon.png"><link rel="icon" type="image/png" href="./apple-touch-icon.png"><meta name="apple-mobile-web-app-title" content="競艇オッズ監査"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="viewport" content="width=device-width,initial-scale=1"><title>競艇オッズ監査 v2.2.5</title><style>
+<!doctype html><html lang="ja"><head><meta charset="utf-8"><link rel="apple-touch-icon" sizes="180x180" href="./apple-touch-icon.png"><link rel="icon" type="image/png" href="./apple-touch-icon.png"><meta name="apple-mobile-web-app-title" content="競艇オッズ監査"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="viewport" content="width=device-width,initial-scale=1"><title>競艇オッズ監査 v2.2.6</title><style>
 :root{font-family:system-ui,-apple-system,"Noto Sans JP",sans-serif;background:#f2f6fb;color:#17263a}*{box-sizing:border-box}body{margin:0}main{max-width:1100px;margin:auto;padding:12px 12px 65px}header{background:#143354;color:white;border-radius:13px;padding:20px}h1{font-size:1.45rem;margin:0}h2{font-size:1.12rem;margin:0 0 12px}h3{font-size:1rem;margin:12px 0 6px}.sub{color:#63758a;font-size:.88rem}.panel{background:white;border:1px solid #d7e2ef;border-radius:12px;padding:16px;margin-top:13px}p{line-height:1.55}label{display:block;font-size:.92rem;font-weight:600}input,select,button{font:inherit}input[type=text],input[type=url],select{padding:10px;border-radius:8px;border:1px solid #afc0d0;background:white;max-width:100%;width:100%;margin-top:6px}input[type=file]{width:100%;font-size:.87rem;margin:9px 0}button{border:0;border-radius:9px;background:#1667b4;color:white;padding:12px 16px;cursor:pointer;font-weight:700;touch-action:manipulation}button.secondary{background:#e6eff9;color:#174269}button:disabled{opacity:.45;cursor:not-allowed}.row{display:flex;gap:9px;flex-wrap:wrap;align-items:center}.row>*{flex:1}.meta{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}.inputs{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}.filecard{border:1px dashed #91a8bf;border-radius:9px;padding:12px;min-width:0}.filecard b{display:block}.notice{background:#eff6ff;padding:10px;border-radius:8px;font-size:.88rem}.good{color:#087744}.warn{color:#a35b00}.bad{color:#bb2633}.view{position:relative;touch-action:none;max-width:100%;display:inline-block;background:#ddd;border:1px solid #ccd5e1}.view canvas{display:block;max-width:100%;width:auto;height:auto;touch-action:none}.cropbox{margin-top:12px;padding:10px;border:1px solid #e1e7ef;border-radius:9px}.cropinfo{font-size:.85rem;color:#55687e}.statgrid{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}.stat{background:#f1f6fb;border-radius:9px;text-align:center;padding:10px 4px}.stat strong{display:block;font-size:1.25rem}.tablewrap{overflow:auto;max-height:530px;border:1px solid #dbe3eb;border-radius:8px;margin-top:10px}table{border-collapse:collapse;width:100%;font-size:.85rem}td,th{padding:7px;border-bottom:1px solid #e8edf2;white-space:nowrap;text-align:left}th{background:#edf4fd;position:sticky;top:0}td input[type=text]{min-width:78px;width:90px;margin:0;padding:7px}td input[type=checkbox]{width:20px;height:20px}.hidden{display:none}.preview{height:100px;max-width:100%;object-fit:contain;display:block;margin:6px 0}.export{width:100%;min-height:160px;border:1px solid #bac9d9;border-radius:8px;font-size:.8rem;padding:8px}.small{font-size:.8rem}.sample{width:175px;height:68px;object-fit:contain;border:1px solid #cdd6e2;background:#fff;display:block}.keycell{font-weight:700}.betstats{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin:10px 0}.betstat{border:1px solid #d8e3f0;border-radius:8px;padding:9px;font-size:.83rem}.betstat b{display:block;font-size:1rem}.tinybtn{padding:6px 10px;font-size:.8rem;background:#e6eff9;color:#174269}@media(max-width:720px){.betstats{grid-template-columns:repeat(2,1fr)}}.needs{background:#fff5e6}.uncertain{background:#fff0e9}.reviewnote{font-size:.78rem;color:#975319;white-space:normal;max-width:200px}.reviewnote b{display:block}.cropbox canvas{cursor:crosshair}.queue-dialog{border:0;border-radius:14px;padding:18px;width:min(95vw,700px);max-height:90vh;overflow:auto;box-shadow:0 20px 65px #2236}.queue-dialog::backdrop{background:#14233c99}.queue-dialog input{width:100%;padding:11px;border:1px solid #aabbd0;border-radius:8px;font-size:1.1rem}.queue-dialog button{margin:4px 0}.queue-dialog .row{display:flex;gap:8px;flex-wrap:wrap}.queue-dialog .row>*{flex:1;min-width:160px}@media(max-width:720px){.meta{grid-template-columns:repeat(2,1fr)}.inputs{grid-template-columns:1fr}.statgrid{grid-template-columns:repeat(2,1fr)}main{padding:8px 8px 45px}.panel{padding:12px}h1{font-size:1.2rem}}
 
 .batch-item.editing{border-color:#1976bb;background:#edf7ff}.batch-item.prefilled{border-color:#5c9bba}.batch-dialog{border:0;border-radius:14px;padding:16px;width:min(96vw,1100px);max-height:94vh;overflow:auto;box-shadow:0 20px 65px #2236}.batch-dialog::backdrop{background:#14233cb3}.batch-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}.batch-item{border:1px solid #cbd7e4;border-radius:10px;padding:10px;background:white;min-width:0}.batch-item.needs{background:#fff8ea}.batch-item canvas{display:block;width:100%;height:95px;background:white;border:1px solid #dde5ee;object-fit:contain}.batch-item input[type=text]{width:100%;padding:8px;margin:5px 0;border:1px solid #b3c3d6;border-radius:6px}.batch-item .quickpick{padding:6px 8px;margin:3px 4px 3px 0;font-size:.76rem;background:#eaf1fb;color:#204d76}.batch-item .candidate-state{font-size:.76rem;border-radius:6px;padding:5px 7px;background:#e8f2ff;color:#16456c;margin:5px 0;line-height:1.45}.batch-item .candidate-state.unclear{background:#fff0df;color:#8c4d10}.batch-item input[readonly]{background:#f5f9ff;color:#17263a;opacity:1}.batch-item .candidate-warning{font-size:.76rem;color:#9a5414;min-height:2.2em}.batch-item .batchselect{display:flex;gap:8px;align-items:center;font-size:.83rem}.batch-item .batchselect input{width:20px;height:20px}.batch-toolbar{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin:12px 0}.batch-toolbar>*{flex:1;min-width:125px}.batch-dialog button{padding:10px}.savebar{display:flex;gap:8px;flex-wrap:wrap;align-items:center}.savebar button{flex:1;min-width:145px}.savebar p{flex-basis:100%}@media(max-width:750px){.batch-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:450px){.batch-grid{grid-template-columns:1fr}}
@@ -49,7 +49,7 @@ body[data-step="review"] #result #recalcPanel{display:none}
 #simpleHome .simpleAction[hidden]{display:none}
 #result.hidden{display:none!important}
 @media(max-width:680px){.simpleSteps{grid-template-columns:1fr}.simpleStep{min-height:58px;padding:10px;gap:3px}.simpleStep strong{font-size:.92rem}.simpleSummary b{font-size:1.17rem}#simpleHome{padding:12px}.simpleSmallActions{flex-direction:column}.simpleSmallActions button{width:100%}}
-</style></head><body><main><header><h1>🚤 競艇オッズ監査 v2.2.5</h1><div style="opacity:.85;margin-top:5px">スクショ正本｜185通り｜確認・修正・再集計｜iPad / Galaxy / PC</div></header>
+</style></head><body><main><header><h1>🚤 競艇オッズ監査 v2.2.6</h1><div style="opacity:.85;margin-top:5px">スクショ正本｜185通り｜確認・修正・再集計｜iPad / Galaxy / PC</div></header>
 <div id="simpleHome">
   <h2>かんたん3ステップ</h2><p class="simpleIntro">画像を読む → 間違いだけ直す → 分析室に渡す。正しい倍率はチェック不要です。</p>
   <div class="simpleSteps" role="group" aria-label="操作手順">
@@ -74,7 +74,13 @@ body[data-step="review"] #result #recalcPanel{display:none}
 <button type="button" class="secondary" id="restoreUrl223" disabled>監査中のURLに戻す</button>
 <button type="button" class="secondary" id="newRace223" disabled>別レースの監査を開始</button>
 <button type="button" class="secondary" id="backupLegacy223">旧版の保存データを控えとして保存</button></div><p id="scopeMsg223" class="sub" role="status"></p></section>
-<section class="panel" id="imageInput"><h2>② スクショを3枚選択</h2><div class="notice">元画像は端末内で処理します。画像を外部サーバーへ送信する機能はありません。文字認識エンジンは初回にインターネットから読み込みます。</div><div class="inputs"><div class="filecard"><b>1枚目｜3連単（120）</b><input id="f3t" type="file" accept="image/*"><span id="n3t" class="sub">未選択</span></div><div class="filecard"><b>2枚目｜2連単＋2連複（45）</b><input id="f2" type="file" accept="image/*"><span id="n2" class="sub">未選択</span></div><div class="filecard"><b>3枚目｜3連複（20）</b><input id="f3f" type="file" accept="image/*"><span id="n3f" class="sub">未選択</span></div></div><p class="sub">Galaxyの全画面スクショは表の周りに余白があるため、下で表の範囲を囲んでね。iPadの表だけの画像も、枠が正しいか見てね。</p><div id="cropArea" class="hidden"><h3>表の範囲を選択（重要）</h3><p class="sub">各画像をタップ／ドラッグして、<b>6艇の見出し行の左上から、6艇目の列の右下（オッズ最下段）まで</b>を囲んでね。2枚目は上表と下表を個別に囲むよ。枠は後から何度でも引き直せる。</p><div id="cropSlots"></div></div><div class="row" style="margin-top:12px"><button id="run" type="button">3枚を解析する</button><button id="manual" type="button" class="secondary">空欄の監査表を開く</button><button id="resumeHome" type="button" class="secondary">前回の監査を再開</button></div><p id="log" role="status" aria-live="polite" class="sub">公式URLでレースを確認してから、画像を3枚選んでね。</p></section>
+<section class="panel" id="imageInput"><h2>② スクショを3枚選択</h2><div class="notice">元画像は端末内で処理します。画像を外部サーバーへ送信する機能はありません。文字認識エンジンは初回にインターネットから読み込みます。</div><div class="inputs"><div class="filecard"><b>1枚目｜3連単（120）</b><input id="f3t" type="file" accept="image/*"><span id="n3t" class="sub">未選択</span></div><div class="filecard"><b>2枚目｜2連単＋2連複（45）</b><input id="f2" type="file" accept="image/*"><span id="n2" class="sub">未選択</span></div><div class="filecard"><b>3枚目｜3連複（20）</b><input id="f3f" type="file" accept="image/*"><span id="n3f" class="sub">未選択</span></div></div><details class="panel" id="imageAlternatives226"><summary>写真を選べないとき</summary>
+<p class="sub">先にレースを設定し、入れる枠を選んでください。写真アプリでスクショを開いて「コピー」すると、ここに1枚ずつ貼れます。</p>
+<label for="imageSlot226">画像を入れる枠</label><select id="imageSlot226"><option value="f3t">1枚目：3連単</option><option value="f2">2枚目：2連単＋2連複</option><option value="f3f">3枚目：3連複</option></select>
+<div class="row" style="margin:8px 0"><button id="clipboardImage226" type="button" class="secondary">コピーした画像を貼る</button></div>
+<div id="pasteImage226" contenteditable="true" role="textbox" aria-label="画像の貼り付け欄" style="min-height:44px;padding:10px;border:1px dashed currentColor;border-radius:6px">ここを長押しして「ペースト」</div>
+<label for="anyImage226">「ファイル」の画像がグレーなら、形式を絞らない選択欄</label><input id="anyImage226" type="file">
+<p class="sub">選んだ画像はこの端末内だけで読み込みます。PDFなど、画像でないファイルは入りません。</p><p class="sub" id="alternativeStatus226" role="status"></p></details><p class="sub">Galaxyの全画面スクショは表の周りに余白があるため、下で表の範囲を囲んでね。iPadの表だけの画像も、枠が正しいか見てね。</p><div id="cropArea" class="hidden"><h3>表の範囲を選択（重要）</h3><p class="sub">各画像をタップ／ドラッグして、<b>6艇の見出し行の左上から、6艇目の列の右下（オッズ最下段）まで</b>を囲んでね。2枚目は上表と下表を個別に囲むよ。枠は後から何度でも引き直せる。</p><div id="cropSlots"></div></div><div class="row" style="margin-top:12px"><button id="run" type="button">3枚を解析する</button><button id="manual" type="button" class="secondary">空欄の監査表を開く</button><button id="resumeHome" type="button" class="secondary">前回の監査を再開</button></div><p id="log" role="status" aria-live="polite" class="sub">公式URLでレースを確認してから、画像を3枚選んでね。</p></section>
 <section class="panel hidden" id="result"><h2>③ 全185通りを読み取り・監査 → ④ データ分析室へ引き継ぎ</h2><div class="row" style="margin:12px 0"><button type="button" id="extraOcr" class="secondary">疑わしい倍率を追加OCRで再確認（未照合のみ）</button></div><p id="extraOcrStatus" class="ocr-extra-status" role="status">追加OCRは未確認の項目だけを対象にします。目視確認済みの値は変えません。</p><p id="auditStateDisplay" class="notice" role="status">⚪ 解析未実行・結果未確定。185件の空欄表示は解析成功を意味しません。</p><div id="stats" class="statgrid"></div><div id="betstats" class="betstats"></div>
 <div class="pick-panel" id="prePanel"><h3>📋 解析中・監査中の全オッズ資料（暫定）</h3>
 <p class="sub">185通りを自動解析しますが、全件を手動でチェックする必要はありません。読み取れた数値は「OCR参考・未照合」、欠落や食い違いは「未読・候補」として区別します。参考値は誤読の可能性があるため、データ分析室では参考値として扱い、確定オッズと混同しないでください。</p>
@@ -212,13 +218,23 @@ function saveRegion(d){const img=images[d.file],b=regions[d.id];if(!img||!b)retu
 function validateRect(d){const img=images[d.file],b=regions[d.id];if(!img||!b)return false;const width=b[2]-b[0],height=b[3]-b[1];return width>=180&&height>=80&&height/width>.10&&height/width<1.5&&b[0]>=0&&b[1]>=0&&b[2]<=img.width&&b[3]<=img.height;}
 const chosenFileNames225={};
 async function fileChanged(id){
- const input=$(id),label=$(id==='f3t'?'n3t':id==='f2'?'n2':'n3f'),log=$('log'),file=input.files[0];
- if(!file)return; // キャンセルしても、すでに開いた画像は保持。
- input.value=''; // 同じ画像でも選び直せる。File 自体はこの処理で保持。
+ // iOSが返したFileを読み終えるまでネイティブの選択状態を変更しない。
+ const input=$(id);
+ return receive226(id,input.files[0]);
+}
+async function receive226(id,file){
+ if(!['f3t','f2','f3f'].includes(id)||!file)return;
+ const label=$(id==='f3t'?'n3t':id==='f2'?'n2':'n3f'),log=$('log');
  if(busy223()){log.textContent='⚠ 読み取り中です。処理が終わってからスクショを選び直してください。';return;}
  if(!actionReady223()){
   log.textContent=bound223?'⚠ 入力URLと監査中のレースが違います。①のレース情報から、監査中のURLに戻すか「別レースの監査を開始」を押してください。画像や倍率は上書きしていません。':'⚠ 先に「レース情報（公式URL）を入力」で対象レースを設定してから、スクショを選び直してください。';
   return;
+ }
+ if(file.type&&!/^image\//i.test(file.type)&&file.type!=='application/octet-stream'){
+  log.textContent='⚠ PNGやJPEGなどの画像を選んでください。前のスクショと倍率はそのままです。';return;
+ }
+ if(file.type==='image/svg+xml'||file.size>30*1024*1024){
+  log.textContent='⚠ スクショ画像（30 MB以下）を選んでください。前のスクショと倍率はそのままです。';return;
  }
  const ticket={},epoch=scope223;loading223[id]=ticket;
  const still=()=>epoch===scope223&&loading223[id]===ticket&&matching223();
@@ -238,7 +254,7 @@ async function fileChanged(id){
    try{createCrops()}catch{}
    throw e;
   }
-  chosenFileNames225[id]=file.name;label.textContent=file.name;
+  const name=file.name||'貼り付けたスクショ';chosenFileNames225[id]=name;label.textContent=name;
   log.textContent='✅ スクショを開きました。青枠を確認してください。保存済みの倍率・照合状態はそのままです。撮影時点が違う画像に替えた場合は、倍率を元画像と再照合してください。';
  }catch(e){
   if(still()){
@@ -248,6 +264,51 @@ async function fileChanged(id){
  }finally{if(loading223[id]===ticket)delete loading223[id];}
 }
 for(const id of ['f3t','f2','f3f'])$(id).onchange=()=>fileChanged(id);
+const pasteHint226='ここを長押しして「ペースト」';
+const clearPaste226=()=>$('pasteImage226').textContent=pasteHint226;
+let altPicker226=null,clipboardRun226=0;
+function context226(){return actionReady223()&&!busy223()?{slot:$('imageSlot226').value,epoch:scope223,race:bound223.race_id}:null}
+function contextOK226(c){return !!c&&c.epoch===scope223&&c.race===bound223?.race_id&&matching223()}
+function explainContext226(){$('log').textContent='⚠ 先に「① 画像を読む」のレース情報で、監査対象の公式URLを確認してください。読み取り中なら完了後にやり直してください。';}
+$('anyImage226').addEventListener('click',()=>{altPicker226={bound:context226()};});
+$('anyImage226').onchange=()=>{
+ const p=altPicker226?altPicker226.bound:context226();altPicker226=null;const file=$('anyImage226').files[0];
+ if(!file)return;if(!contextOK226(p)){explainContext226();return;}
+ return receive226(p.slot,file);
+};
+$('pasteImage226').addEventListener('paste',e=>{
+ e.preventDefault();clearPaste226();
+ const prior=context226();if(!prior){explainContext226();return;}
+ const imgs=Array.from(e.clipboardData?.files||[]).filter(x=>/^image\//i.test(x.type));
+ const items=Array.from(e.clipboardData?.items||[]);
+ const file=imgs[0]||items.find(x=>x.kind==='file'&&/^image\//i.test(x.type))?.getAsFile();
+ if(!file){$('log').textContent='⚠ コピーした画像が見つかりません。写真アプリでスクショを1枚コピーしてください。';return;}
+ return receive226(prior.slot,file);
+});
+$('pasteImage226').addEventListener('beforeinput',e=>e.preventDefault());
+$('pasteImage226').addEventListener('drop',e=>e.preventDefault());
+$('pasteImage226').addEventListener('input',clearPaste226);
+new MutationObserver(()=>{if($('imageAlternatives226').open)$('alternativeStatus226').textContent=$('log').textContent;})
+ .observe($('log'),{childList:true,subtree:true,characterData:true});
+$('clipboardImage226').onclick=async()=>{
+ const prior=context226();if(!prior){explainContext226();return;}
+ const ticket=++clipboardRun226;
+ try{
+  if(typeof navigator.clipboard?.read!=='function')throw Error('unavailable');
+  const items=await navigator.clipboard.read();
+  if(ticket!==clipboardRun226||!contextOK226(prior))return;
+  for(const item of items){
+   const type=item.types.find(t=>t==='image/png')??item.types.find(t=>/^image\/(?:jpeg|webp|gif|heic|heif)$/i.test(t));
+   if(!type)continue;
+   const file=await item.getType(type);
+   if(ticket!==clipboardRun226||!contextOK226(prior))return;
+   return await receive226(prior.slot,file);
+  }
+  $('log').textContent='⚠ コピーした画像が見つかりません。写真アプリでスクショを1枚コピーしてください。';
+ }catch{
+  if(ticket===clipboardRun226&&contextOK226(prior))$('log').textContent='⚠ 自動で貼れない場合は、上の貼り付け欄を長押しして「ペースト」を選んでください。';
+ }
+};
 function createCrops(){const root=$('cropSlots');root.replaceChildren();$('cropArea').classList.toggle('hidden',!Object.keys(images).length);for(const def of defs){const img=images[def.file];if(!img)continue;const wrap=document.createElement('div');wrap.className='cropbox';wrap.innerHTML='<b></b><p class="cropinfo">自動検出した青枠を確認。外れている時だけドラッグで調整。調整内容はこの端末に保存できます。</p><div class="view"><canvas></canvas></div><p class="cropinfo"></p><button type="button" class="secondary">画像全体を選択</button> <button type="button" class="secondary">自動再検出</button> <button type="button" class="secondary">この枠を保存</button>';wrap.querySelector('b').textContent=def.title;root.append(wrap);const canvas=wrap.querySelector('canvas'),ctx=canvas.getContext('2d'),info=wrap.querySelectorAll('p')[1];const scale=Math.min(1,Math.min(860,window.innerWidth-62)/img.width);canvas.width=Math.round(img.width*scale);canvas.height=Math.round(img.height*scale);let origin=null;
 function draw(){ctx.clearRect(0,0,canvas.width,canvas.height);ctx.drawImage(img,0,0,canvas.width,canvas.height);let [x0,y0,x1,y1]=regions[def.id];ctx.fillStyle='rgba(0,147,255,.09)';ctx.fillRect(x0*scale,y0*scale,(x1-x0)*scale,(y1-y0)*scale);ctx.strokeStyle='#00a7ff';ctx.lineWidth=3;ctx.strokeRect(x0*scale,y0*scale,(x1-x0)*scale,(y1-y0)*scale);info.textContent=`${regionMethods[def.id]||'手動'}：${Math.round(x1-x0)} × ${Math.round(y1-y0)} px／見出し・全列・最下段を確認`;}
 function pos(e){const rc=canvas.getBoundingClientRect();return [Math.max(0,Math.min(img.width,(e.clientX-rc.left)*img.width/rc.width)),Math.max(0,Math.min(img.height,(e.clientY-rc.top)*img.height/rc.height))]}
