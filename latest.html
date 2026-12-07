@@ -1,4 +1,4 @@
-<!doctype html><html lang="ja"><head><meta charset="utf-8"><link rel="apple-touch-icon" sizes="180x180" href="./apple-touch-icon.png"><link rel="icon" type="image/png" href="./apple-touch-icon.png"><meta name="apple-mobile-web-app-title" content="競艇オッズ監査"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="viewport" content="width=device-width,initial-scale=1"><title>競艇オッズ監査 v2.2.6</title><style>
+<!doctype html><html lang="ja"><head><meta charset="utf-8"><link rel="apple-touch-icon" sizes="180x180" href="./apple-touch-icon.png"><link rel="icon" type="image/png" href="./apple-touch-icon.png"><meta name="apple-mobile-web-app-title" content="競艇オッズ監査"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="viewport" content="width=device-width,initial-scale=1"><title>競艇オッズ監査 v2.2.7</title><style>
 :root{font-family:system-ui,-apple-system,"Noto Sans JP",sans-serif;background:#f2f6fb;color:#17263a}*{box-sizing:border-box}body{margin:0}main{max-width:1100px;margin:auto;padding:12px 12px 65px}header{background:#143354;color:white;border-radius:13px;padding:20px}h1{font-size:1.45rem;margin:0}h2{font-size:1.12rem;margin:0 0 12px}h3{font-size:1rem;margin:12px 0 6px}.sub{color:#63758a;font-size:.88rem}.panel{background:white;border:1px solid #d7e2ef;border-radius:12px;padding:16px;margin-top:13px}p{line-height:1.55}label{display:block;font-size:.92rem;font-weight:600}input,select,button{font:inherit}input[type=text],input[type=url],select{padding:10px;border-radius:8px;border:1px solid #afc0d0;background:white;max-width:100%;width:100%;margin-top:6px}input[type=file]{width:100%;font-size:.87rem;margin:9px 0}button{border:0;border-radius:9px;background:#1667b4;color:white;padding:12px 16px;cursor:pointer;font-weight:700;touch-action:manipulation}button.secondary{background:#e6eff9;color:#174269}button:disabled{opacity:.45;cursor:not-allowed}.row{display:flex;gap:9px;flex-wrap:wrap;align-items:center}.row>*{flex:1}.meta{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}.inputs{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}.filecard{border:1px dashed #91a8bf;border-radius:9px;padding:12px;min-width:0}.filecard b{display:block}.notice{background:#eff6ff;padding:10px;border-radius:8px;font-size:.88rem}.good{color:#087744}.warn{color:#a35b00}.bad{color:#bb2633}.view{position:relative;touch-action:none;max-width:100%;display:inline-block;background:#ddd;border:1px solid #ccd5e1}.view canvas{display:block;max-width:100%;width:auto;height:auto;touch-action:none}.cropbox{margin-top:12px;padding:10px;border:1px solid #e1e7ef;border-radius:9px}.cropinfo{font-size:.85rem;color:#55687e}.statgrid{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}.stat{background:#f1f6fb;border-radius:9px;text-align:center;padding:10px 4px}.stat strong{display:block;font-size:1.25rem}.tablewrap{overflow:auto;max-height:530px;border:1px solid #dbe3eb;border-radius:8px;margin-top:10px}table{border-collapse:collapse;width:100%;font-size:.85rem}td,th{padding:7px;border-bottom:1px solid #e8edf2;white-space:nowrap;text-align:left}th{background:#edf4fd;position:sticky;top:0}td input[type=text]{min-width:78px;width:90px;margin:0;padding:7px}td input[type=checkbox]{width:20px;height:20px}.hidden{display:none}.preview{height:100px;max-width:100%;object-fit:contain;display:block;margin:6px 0}.export{width:100%;min-height:160px;border:1px solid #bac9d9;border-radius:8px;font-size:.8rem;padding:8px}.small{font-size:.8rem}.sample{width:175px;height:68px;object-fit:contain;border:1px solid #cdd6e2;background:#fff;display:block}.keycell{font-weight:700}.betstats{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin:10px 0}.betstat{border:1px solid #d8e3f0;border-radius:8px;padding:9px;font-size:.83rem}.betstat b{display:block;font-size:1rem}.tinybtn{padding:6px 10px;font-size:.8rem;background:#e6eff9;color:#174269}@media(max-width:720px){.betstats{grid-template-columns:repeat(2,1fr)}}.needs{background:#fff5e6}.uncertain{background:#fff0e9}.reviewnote{font-size:.78rem;color:#975319;white-space:normal;max-width:200px}.reviewnote b{display:block}.cropbox canvas{cursor:crosshair}.queue-dialog{border:0;border-radius:14px;padding:18px;width:min(95vw,700px);max-height:90vh;overflow:auto;box-shadow:0 20px 65px #2236}.queue-dialog::backdrop{background:#14233c99}.queue-dialog input{width:100%;padding:11px;border:1px solid #aabbd0;border-radius:8px;font-size:1.1rem}.queue-dialog button{margin:4px 0}.queue-dialog .row{display:flex;gap:8px;flex-wrap:wrap}.queue-dialog .row>*{flex:1;min-width:160px}@media(max-width:720px){.meta{grid-template-columns:repeat(2,1fr)}.inputs{grid-template-columns:1fr}.statgrid{grid-template-columns:repeat(2,1fr)}main{padding:8px 8px 45px}.panel{padding:12px}h1{font-size:1.2rem}}
 
 .batch-item.editing{border-color:#1976bb;background:#edf7ff}.batch-item.prefilled{border-color:#5c9bba}.batch-dialog{border:0;border-radius:14px;padding:16px;width:min(96vw,1100px);max-height:94vh;overflow:auto;box-shadow:0 20px 65px #2236}.batch-dialog::backdrop{background:#14233cb3}.batch-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}.batch-item{border:1px solid #cbd7e4;border-radius:10px;padding:10px;background:white;min-width:0}.batch-item.needs{background:#fff8ea}.batch-item canvas{display:block;width:100%;height:95px;background:white;border:1px solid #dde5ee;object-fit:contain}.batch-item input[type=text]{width:100%;padding:8px;margin:5px 0;border:1px solid #b3c3d6;border-radius:6px}.batch-item .quickpick{padding:6px 8px;margin:3px 4px 3px 0;font-size:.76rem;background:#eaf1fb;color:#204d76}.batch-item .candidate-state{font-size:.76rem;border-radius:6px;padding:5px 7px;background:#e8f2ff;color:#16456c;margin:5px 0;line-height:1.45}.batch-item .candidate-state.unclear{background:#fff0df;color:#8c4d10}.batch-item input[readonly]{background:#f5f9ff;color:#17263a;opacity:1}.batch-item .candidate-warning{font-size:.76rem;color:#9a5414;min-height:2.2em}.batch-item .batchselect{display:flex;gap:8px;align-items:center;font-size:.83rem}.batch-item .batchselect input{width:20px;height:20px}.batch-toolbar{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin:12px 0}.batch-toolbar>*{flex:1;min-width:125px}.batch-dialog button{padding:10px}.savebar{display:flex;gap:8px;flex-wrap:wrap;align-items:center}.savebar button{flex:1;min-width:145px}.savebar p{flex-basis:100%}@media(max-width:750px){.batch-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:450px){.batch-grid{grid-template-columns:1fr}}
@@ -49,7 +49,7 @@ body[data-step="review"] #result #recalcPanel{display:none}
 #simpleHome .simpleAction[hidden]{display:none}
 #result.hidden{display:none!important}
 @media(max-width:680px){.simpleSteps{grid-template-columns:1fr}.simpleStep{min-height:58px;padding:10px;gap:3px}.simpleStep strong{font-size:.92rem}.simpleSummary b{font-size:1.17rem}#simpleHome{padding:12px}.simpleSmallActions{flex-direction:column}.simpleSmallActions button{width:100%}}
-</style></head><body><main><header><h1>🚤 競艇オッズ監査 v2.2.6</h1><div style="opacity:.85;margin-top:5px">スクショ正本｜185通り｜確認・修正・再集計｜iPad / Galaxy / PC</div></header>
+</style></head><body><main><header><h1>🚤 競艇オッズ監査 v2.2.7</h1><div style="opacity:.85;margin-top:5px">スクショ正本｜185通り｜確認・修正・再集計｜iPad / Galaxy / PC</div></header>
 <div id="simpleHome">
   <h2>かんたん3ステップ</h2><p class="simpleIntro">画像を読む → 間違いだけ直す → 分析室に渡す。正しい倍率はチェック不要です。</p>
   <div class="simpleSteps" role="group" aria-label="操作手順">
@@ -58,7 +58,7 @@ body[data-step="review"] #result #recalcPanel{display:none}
     <button type="button" class="simpleStep" data-go="export"><strong>③ 分析室へ渡す</strong><small>再集計・JSON保存</small></button>
   </div>
   <div class="simpleSummary" aria-live="polite"><b id="simpleCount">0 / 185件</b><span id="simpleCountLabel">画像照合済み</span><span id="simplePending">未確認 185件</span><div class="progressbar" aria-hidden="true"><i id="simpleProgress"></i></div></div>
-  <div class="simpleAction" id="simpleScanAction"><h2>① スクショ3枚を選ぶ</h2><p>下の画像選択欄から3連単・2連単＋2連複・3連複を選んで、解析ボタンを押してください。</p><div class="simpleSmallActions"><button type="button" id="simpleResume" class="secondary">前回の保存データを再開</button><button type="button" id="simpleUrl" class="secondary">レース情報（公式URL）を入力</button></div><details id="racePicker224" class="panel">
+  <div class="simpleAction" id="simpleScanAction"><h2>① スクショ3枚を選ぶ</h2><p>スクショを先に選んでもOK。公式URLを読み取ると、選んだ画像を開けます。</p><div class="simpleSmallActions"><button type="button" id="simpleResume" class="secondary">前回の保存データを再開</button><button type="button" id="simpleUrl" class="secondary">レース情報（公式URL）を入力</button></div><details id="racePicker224" class="panel">
 <summary>保存したレースを選ぶ</summary>
 <label for="raceChoices224">開催日・場・レース番号</label>
 <select id="raceChoices224" disabled><option value="">レースを選択</option></select>
@@ -74,7 +74,7 @@ body[data-step="review"] #result #recalcPanel{display:none}
 <button type="button" class="secondary" id="restoreUrl223" disabled>監査中のURLに戻す</button>
 <button type="button" class="secondary" id="newRace223" disabled>別レースの監査を開始</button>
 <button type="button" class="secondary" id="backupLegacy223">旧版の保存データを控えとして保存</button></div><p id="scopeMsg223" class="sub" role="status"></p></section>
-<section class="panel" id="imageInput"><h2>② スクショを3枚選択</h2><div class="notice">元画像は端末内で処理します。画像を外部サーバーへ送信する機能はありません。文字認識エンジンは初回にインターネットから読み込みます。</div><div class="inputs"><div class="filecard"><b>1枚目｜3連単（120）</b><input id="f3t" type="file" accept="image/*"><span id="n3t" class="sub">未選択</span></div><div class="filecard"><b>2枚目｜2連単＋2連複（45）</b><input id="f2" type="file" accept="image/*"><span id="n2" class="sub">未選択</span></div><div class="filecard"><b>3枚目｜3連複（20）</b><input id="f3f" type="file" accept="image/*"><span id="n3f" class="sub">未選択</span></div></div><details class="panel" id="imageAlternatives226"><summary>写真を選べないとき</summary>
+<section class="panel" id="imageInput"><h2>② スクショを3枚選択</h2><div class="notice">元画像は端末内で処理します。画像を外部サーバーへ送信する機能はありません。文字認識エンジンは初回にインターネットから読み込みます。</div><div id="waitingUrl227" class="notice" role="status">公式URLが未設定です。先に画像を選んだ場合は、URLを読み取るまでこの画面で待機します。</div><button type="button" id="goUrl227" class="secondary">ここから公式URLを設定</button><div class="inputs"><div class="filecard"><b>1枚目｜3連単（120）</b><input id="f3t" type="file" accept="image/*"><span id="n3t" class="sub">未選択</span></div><div class="filecard"><b>2枚目｜2連単＋2連複（45）</b><input id="f2" type="file" accept="image/*"><span id="n2" class="sub">未選択</span></div><div class="filecard"><b>3枚目｜3連複（20）</b><input id="f3f" type="file" accept="image/*"><span id="n3f" class="sub">未選択</span></div></div><details class="panel" id="imageAlternatives226"><summary>写真を選べないとき</summary>
 <p class="sub">先にレースを設定し、入れる枠を選んでください。写真アプリでスクショを開いて「コピー」すると、ここに1枚ずつ貼れます。</p>
 <label for="imageSlot226">画像を入れる枠</label><select id="imageSlot226"><option value="f3t">1枚目：3連単</option><option value="f2">2枚目：2連単＋2連複</option><option value="f3f">3枚目：3連複</option></select>
 <div class="row" style="margin:8px 0"><button id="clipboardImage226" type="button" class="secondary">コピーした画像を貼る</button></div>
@@ -103,7 +103,7 @@ body[data-step="review"] #result #recalcPanel{display:none}
 <p class="sub">※ 画像確認画面で保存すると、元画像を見比べた入力済みの項目は「チェックなし」でも照合済みになります。入力欄が空欄・元画像なし・保留指定の項目は除外し、理由と件数を表示します。桁数や小数点の自動判定は保存を妨げません。保存前のOCR候補・保留・画像がない項目は参考値のままです。</p>
 </section>
 <div class="row"><button type="button" id="retry" class="secondary">未読・保留を再認識する</button><button type="button" id="missing" class="secondary">未読・要確認を表示</button><button type="button" id="reviewnext">未照合を順番に確認</button></div><p class="sub" id="retrymsg">再認識は未読・保留だけを対象にします（数十秒〜数分かかることがあります）。</p><p class="sub">⚠ 4桁でOCR3回一致しても画像との一致は保証されません。確認ボタンで数字の末尾・小数点を拡大照合してからチェック。未読・候補・入力値は未照合です。</p><div class="row"><label>券種<select id="filter"><option value="all">すべて</option><option value="3t">3連単</option><option value="2t">2連単</option><option value="2f">2連複</option><option value="3f">3連複</option></select></label><label>確認<select id="status"><option value="all">すべて</option><option value="attention">未読・未照合</option><option value="missing">未読・不一致候補</option><option value="pending">画像未照合のみ</option></select></label></div><div class="tablewrap"><table><thead><tr><th>券種</th><th>組合せ</th><th>オッズ</th><th>判定・候補</th><th>画像で見る</th><th>画像確認</th></tr></thead><tbody id="rows"></tbody></table></div><h3>詳細：全185通りの監査表・従来出力</h3><div class="row"><button id="copy" type="button">全文コピー（185通り）</button><button id="txt" type="button" class="secondary">TXT保存</button><button id="json" type="button" class="secondary">JSON保存</button></div><p id="exportmsg" class="sub">コピーが禁止される画面では、下のテキストを長押ししてコピーできるよ。</p><div class="notice" id="exportwarning">未照合のオッズもOCR参考値として分析室へ渡せます。確定値として扱えるのは元画像を確認した値のみです。</div><textarea id="export" class="export" readonly aria-label="引き継ぎ用全文"></textarea></section><dialog id="batchDlg" class="batch-dialog"><h3 id="batchHeading">12件ずつ画像を見比べる</h3><p class="sub"><strong>操作はこれだけ：表示中の元画像と倍率を見比べる → 間違った倍率だけ「修正する」にチェックして直す → 最後に保存。12件ずつモードでも、全件まとめモードでも同じ操作だよ。</strong> 数字が正しければ<strong>チェック不要</strong>。読めない場合は「保留」にチェック。候補が空欄の場合は倍率を入力して修正するか保留にしてください。元画像を表示できない項目は保存しません。保存直後に「保存・保留の内訳」を表示します。<strong>桁数・小数点の自動推定は参考情報なので、画像と表示倍率が一致していればチェックなしで確定できます。</strong><strong>保存ボタンは表示中の倍率を目視確認したという意思表示</strong>です。保存していないページやOCRだけの倍率は照合済みにしません。</p><div id="batchBulkNotice">⚠ このモードでは最大185件をまとめて表示します。すべての元画像と表示倍率を実際に見比べてください。<strong>未確認の数字を正解として一括認定するためのボタンではありません。</strong>不明な倍率は「保留」、間違いは「修正する」を選んでから、最後に一度だけ保存してください。元画像なし・空欄は保存されません。</div><div class="batch-toolbar"><label>表示対象<select id="batchMode"><option value="unverified" selected>未照合すべて（12件ずつ）</option><option value="bulk">未照合をすべて表示（保存1回）</option><option value="suspect">要確認だけ（空欄も含む）</option><option value="priority">要確認を優先</option><option value="all">185件すべて</option></select></label><button type="button" id="batchPrev" class="secondary">前の12件</button><button type="button" id="batchNext" class="secondary">次の12件</button><button type="button" id="batchClose" class="secondary">閉じる</button></div><p id="batchPage" class="sub"></p><p id="batchChecklist" class="notice" role="status" aria-live="polite"></p><div id="batchGrid" class="batch-grid"></div><div class="batch-toolbar"><button type="button" id="batchConfirm">この12件を確認して保存（間違いだけチェック）</button><button type="button" id="batchSkip" class="secondary">次の12件へ</button></div><p id="batchMsg" class="sub" role="status" aria-live="assertive"></p></dialog><dialog id="queueDlg" class="queue-dialog"><h3 id="queueTitle">画像照合</h3><p class="sub" id="queueProgress"></p><canvas id="queueCanvas" width="720" height="224" style="width:100%;max-width:100%;border:1px solid #b9c9dc;background:#fff"></canvas><p id="queueHint" class="sub"></p><label>元画像と照合した倍率<input id="queueValue" type="text" inputmode="decimal" autocomplete="off" placeholder="例：20.3 または 1258"></label><div id="queueChoices" class="row" style="margin:9px 0"></div><div class="row"><button id="queueVerify" type="button">照合して確定・次へ</button><button id="queueSkip" class="secondary" type="button">保留して次へ</button></div><p class="sub">⚠ 元画像を目で確認できた場合だけ「確定」を押してください。候補を選んだだけでは確定しません。</p><button id="queueClose" class="secondary" type="button">閉じる</button></dialog><dialog id="previewdlg" style="border:0;border-radius:12px;padding:18px;max-width:min(95vw,600px);box-shadow:0 18px 60px #2335"><h3 id="previewtitle"></h3><p class="sub" id="previewcontext">元画像の行を確認</p><canvas id="previewcanvas" style="width:100%;max-width:420px;image-rendering:auto;border:1px solid #b9c9dc"></canvas><p class="sub">左の組合せと倍率を元のスクショで確認し、一覧の「画像確認」にチェックしてね。</p><button type="button" id="previewclose">閉じる</button></dialog>
-<footer class="sub" style="margin-top:18px">※ v2.2.4（データ分析・要約室引き継ぎ専用版）です。OCR結果の正しさは未保証です。自動OCRは誤読する場合があります。全件の正確さを保証するものではありません。スクショが正本、URLはレース識別用です。</footer></main><script>
+<footer class="sub" style="margin-top:18px">※ v2.2.7（JSON形式は従来どおり）です。OCR結果の正しさは未保証です。自動OCRは誤読する場合があります。全件の正確さを保証するものではありません。スクショが正本、URLはレース識別用です。</footer></main><script>
 'use strict';
 const $=id=>document.getElementById(id);
 const VENUES=['','桐生','戸田','江戸川','平和島','多摩川','浜名湖','蒲郡','常滑','津','三国','びわこ','住之江','尼崎','鳴門','丸亀','児島','宮島','徳山','下関','若松','芦屋','福岡','唐津','大村'];
@@ -119,6 +119,7 @@ const defs=[
 const images={},regions={},regionMethods={}; let data=[],isRunning=false;let savedCounts={};
 let bound223=null,time223='',scope223=0,legacy223=false;
 const loading223={};
+const stagedFiles227={}, imageRequest227={};
 function canonical223(value){
  const u=new URL(String(value||'').trim());
  if(u.protocol!=='https:'||!['www.boatrace.jp','boatrace.jp'].includes(u.hostname)||u.username||u.password||u.port||!/^\/owpc\/(?:pc|sp)\/race\/(?:racelist|beforeinfo|odds(?:3t|3f|2tf|1|k|sf|2t|2f))\/?$/.test(u.pathname))throw Error('BOAT RACE公式の出走表・直前情報・オッズURLを入力してください。');
@@ -139,6 +140,8 @@ function paintBinding223(){
  $('newRace223').disabled=!bound223||!x||matching223()||busy223();
  $('restoreUrl223').disabled=!blocked;
  $('time').disabled=!matching223();
+ const wait=$('waitingUrl227'),count=Object.keys(stagedFiles227).length;
+ wait.hidden=!!bound223&&!blocked;wait.textContent=blocked?'入力URLと監査中のレースが違います。画像は移さず、レース情報を確認してください。':count?'スクショ '+count+' 枚を選択済み。公式URLを読み取ると、選び直さなくても画像を開けます。':'公式URLが未設定です。画像を先に選んでも、URLを読み取るまでこの画面で待機します。';
  const m=$('urlmsg');m.className=(blocked?'warn':bound223?'good':'')+' small';
  m.textContent=blocked?'⚠ 入力URLと監査中のレースが違います。旧レースの倍率・撮影時刻は保持しています。元のURLに戻すか、別レースとして開始してください。':bound223?'✅ 監査対象を固定しました。'+(legacy223?'旧版の照合状態を復元しました。レースとの対応は元画像で確認してください。':'スクショのレース一致は目視で確認してください。'):'公式URLを先に読み取ってください。';
 }
@@ -149,7 +152,7 @@ function bind223(x){
 }
 function readUrl(){
  try{const x=canonical223($('url').value);
- if(!bound223)bind223(x);else if(x.race_id!==bound223.race_id){paintBinding223();return false;}
+ if(!bound223){bind223(x);void openStaged227();}else if(x.race_id!==bound223.race_id){paintBinding223();return false;}
  else paintBinding223();return true;
  }catch(e){paintBinding223();$('urlmsg').textContent='⚠ '+e.message+(bound223?' 監査中のレースは変更していません。':'');$('urlmsg').className='warn small';return false;}
 }
@@ -219,10 +222,36 @@ function validateRect(d){const img=images[d.file],b=regions[d.id];if(!img||!b)re
 const chosenFileNames225={};
 async function fileChanged(id){
  // iOSが返したFileを読み終えるまでネイティブの選択状態を変更しない。
- const input=$(id);
- return receive226(id,input.files[0]);
+ const input=$(id),file=input.files[0];
+ if(!file)return;
+ if(!bound223&&!proposed223()&&!busy223()){
+  stagedFiles227[id]=file;imageRequest227[id]=(imageRequest227[id]||0)+1;
+  $(id==='f3t'?'n3t':id==='f2'?'n2':'n3f').textContent=(file.name||'スクショ')+'（選択済み・URL待ち）';
+  paintBinding223();
+  $('log').textContent='スクショは選択できています。公式URLを読み取ると、選び直さなくても画像が開きます。';return;
+ }
+ return receive226(id,file);
+}
+async function openStaged227(){
+ const scratch=Object.entries(stagedFiles227),previous={...imageRequest227},epoch=scope223,race=bound223?.race_id;
+ if(!scratch.length||!race)return;
+ for(const [slot] of scratch)delete stagedFiles227[slot];
+ let opened=0;
+ for(const [slot,file] of scratch){
+  if(scope223!==epoch||bound223?.race_id!==race||!matching223())return;
+  if(previous[slot]!==imageRequest227[slot])continue;
+  const label=$(slot==='f3t'?'n3t':slot==='f2'?'n2':'n3f');
+  const uploaded=await receive226(slot,file);
+  if(uploaded)opened++;
+  else if(scope223===epoch&&matching223()&&imageRequest227[slot]===previous[slot]+1&&!images[slot])label.textContent='未選択（開けませんでした）';
+ }
+ if(scope223===epoch&&bound223?.race_id===race&&matching223()){
+  $('log').textContent=opened===scratch.length?'✅ 選択済みのスクショ '+opened+' 枚を開きました。青枠を確認してください。':'⚠ '+opened+' / '+scratch.length+' 枚を開きました。未選択の枠の画像を選び直してください。';
+ }
 }
 async function receive226(id,file){
+ imageRequest227[id]=(imageRequest227[id]||0)+1;
+
  if(!['f3t','f2','f3f'].includes(id)||!file)return;
  const label=$(id==='f3t'?'n3t':id==='f2'?'n2':'n3f'),log=$('log');
  if(busy223()){log.textContent='⚠ 読み取り中です。処理が終わってからスクショを選び直してください。';return;}
@@ -256,6 +285,7 @@ async function receive226(id,file){
   }
   const name=file.name||'貼り付けたスクショ';chosenFileNames225[id]=name;label.textContent=name;
   log.textContent='✅ スクショを開きました。青枠を確認してください。保存済みの倍率・照合状態はそのままです。撮影時点が違う画像に替えた場合は、倍率を元画像と再照合してください。';
+  return true;
  }catch(e){
   if(still()){
    label.textContent=images[id]?(chosenFileNames225[id]||'元のスクショを保持'):'未選択';
@@ -909,6 +939,7 @@ function allowStart223(){
 }
 function reset223(){
  scope223++;
+ for(const slot of Object.keys(stagedFiles227))delete stagedFiles227[slot];
  for(const id of ['f3t','f2','f3f']){delete images[id];delete loading223[id];$(id).value='';$(id==='f3t'?'n3t':id==='f2'?'n2':'n3f').textContent='未選択';}
  for(const o of [regions,regionMethods])for(const k of Object.keys(o))delete o[k];
  for(const id of ['batchDlg','queueDlg','previewdlg'])if($(id).open)$(id).close();
@@ -1335,7 +1366,7 @@ $('scopeMsg223').textContent='保存済みの監査は、同じレースのURL�
     else $s('simpleNotice').textContent='先に保存済みデータを再集計してね。';
   });
   proxy('simpleResume','resumeHome',()=>{document.body.classList.remove('show-details')});
-  $s('simpleUrl').onclick=()=>{ $s('basicInfo').style.display='block';$s('basicInfo').scrollIntoView({behavior:'smooth',block:'start'}) };
+  $s('simpleUrl').onclick=$s('goUrl227').onclick=()=>{ $s('basicInfo').style.display='block';$s('basicInfo').scrollIntoView({behavior:'smooth',block:'start'}) };
   $s('reviewScreens225').onclick=()=>{
    const open=document.body.classList.toggle('show-screens225');$s('reviewScreens225').setAttribute('aria-expanded',String(open));
    if(open)$s('imageInput').scrollIntoView({behavior:'smooth',block:'start'});
