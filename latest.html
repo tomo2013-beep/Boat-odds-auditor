@@ -77,7 +77,7 @@ body[data-step="review"] #result #recalcPanel{display:none}
       <p id="missingRule238" class="small">未読：入力欄に有効な倍率がない。保留：候補はあるが桁・小数点や文字の混在でJSONには出さない。どちらも元画像で確認できます。</p>
     </section>
     <div class="simpleSmallActions"><button type="button" id="simpleBulk" class="secondary">全件を確認する</button><button type="button" id="simpleBatch" class="secondary">12件ずつ確認</button><button type="button" id="reviewScreens225" class="secondary" aria-controls="imageInput" aria-expanded="false">スクショを追加・差し替え</button><button type="button" id="simpleDetail" class="secondary">詳細な監査・追加OCRを表示</button></div></div>
-  <div class="simpleAction" id="simpleExportAction" hidden><h2>③ 最新データを分析室へ</h2><p>目視で確認できた件数と未確認の件数を確かめてから、再集計・保存してください。</p><button type="button" id="simpleRecalc">保存済みの185件を再集計する</button><div class="simpleSmallActions"><button type="button" id="simpleJson" class="secondary">最新JSONを保存</button><button type="button" id="simpleTxt" class="secondary">最新TXTを保存</button><button type="button" id="simpleCopy" class="secondary">分析室へ全文コピー</button></div><p id="simpleExportHint" class="small">再集計を実行後に出力できます。</p></div>
+  <div class="simpleAction" id="simpleExportAction" hidden><h2>③ 最新データを分析室へ</h2><p>目視で確認できた件数と未確認の件数を確かめてから、再集計・保存してください。</p><button type="button" id="simpleRecalc">保存済みの185件を再集計する</button><div class="simpleSmallActions"><button type="button" id="simpleJson" class="secondary">監視室用JSON出力</button><button type="button" id="simpleTxt" class="secondary">最新TXTを保存</button><button type="button" id="simpleCopy" class="secondary">分析室へ全文コピー</button></div><p id="simpleExportHint" class="small">再集計を実行後に出力できます。</p></div>
   <p id="simpleNotice" role="status">※ OCR候補は参考値です。元画像と照合していない数値を正解扱いしません。</p>
 </div>
 
@@ -105,7 +105,7 @@ body[data-step="review"] #result #recalcPanel{display:none}
 <h3>④ 保存データを再集計 → 分析室へ最新データを渡す</h3>
 <p class="sub">12件ずつ確認して保存する方法と、全件をまとめて確認して<strong>最後の1回で保存・再集計</strong>する方法を選べるよ。OCRの再実行やスクショの再読み込みは行わず、端末内に保存した185件だけで集計します。</p>
 <div class="row"><button type="button" id="recalcButton">保存済みデータから再集計（OCRなし）</button><button type="button" id="recalcCopy" class="secondary" disabled>再集計185通りを全文コピー</button></div>
-<div class="row"><button type="button" id="recalcTxt" class="secondary" disabled>再集計TXTを保存</button><button type="button" id="recalcJson" class="secondary" disabled>再集計JSONを保存</button></div>
+<div class="row"><button type="button" id="recalcTxt" class="secondary" disabled>再集計TXTを保存</button><button type="button" id="recalcJson" class="secondary" disabled>監視室用JSON出力</button></div>
 <p id="recalcStatus" class="notice" role="status">未集計。修正・確認の保存後に「保存済みデータから再集計」を押してね。</p>
 <div id="recalcStats" class="statgrid"></div>
 <div id="recalcComparison" class="recalc-diff"></div>
